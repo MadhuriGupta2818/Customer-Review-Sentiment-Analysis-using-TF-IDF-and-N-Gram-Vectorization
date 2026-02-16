@@ -1,0 +1,2 @@
+# Customer-Review-Sentiment-Analysis-using-TF-IDF-and-N-Gram-Vectorization
+This project focuses on analyzing customer reviews to extract meaningful insights for sentiment analysis using Natural Language Processing (NLP) techniques. The primary objective is to preprocess raw textual data and transform it into structured numerical representations using TF-IDF vectorization with unigrams, bigrams, and trigrams 
